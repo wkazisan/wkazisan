@@ -1,63 +1,64 @@
 # Hi there, I'm Waiz Kuruni Ahmed Zisan 👋
 
-### Electrical Diploma Engineer | Industrial Automation & Maintenance
+### Diploma Electrical Engineer | PLC, VFD & HMI | Industrial Automation
 
-📍 Near DUET 2nd Campus, Joydebpur, Gazipur, Bangladesh
+📍 Mymensingh, Bangladesh
 
-I am an Electrical Engineer specializing in **Industrial Automation, Control Panel Design, and Factory Maintenance**. I have practical experience working with Siemens PLC, VFDs, HMI, and MCC/RLC wiring. My goal is to optimize industrial processes, reduce downtime, and ensure efficient factory operations.
+🔍 Open to entry-level Maintenance / Automation Engineer roles in Textiles, Pharmaceuticals, Steel, or Power Generation.
+
+Diploma Electrical Engineer working with Siemens S7-1200 PLC (TIA Portal), VFD, HMI, and RLC & MCC control panels. My goal is to optimize industrial processes, reduce downtime, and keep factory operations running efficiently.
 
 ---
 
 ### 🛠️ Core Technical Skills
 
-*   **Automation:** Siemens S7-1200 PLC, TIA Portal, HMI Design, Multi-brand VFD, Servo & Stepper Motor Control.
-*   **Electrical Control:** RLC & MCC Logic Design, DOL / Star-Delta / Forward-Reverse Starters, Industrial Troubleshooting.
-*   **Industrial Communication:** PROFINET, Modbus (RTU, TCP/IP), RS-485.
-*   **Software & IT:** AutoCAD Electrical, Git/GitHub, MS Excel, Factory IO, HTML/CSS.
+- **Automation:** Siemens S7-1200 PLC, TIA Portal, Delta PLC, WPLSoft, Allen Bradley PLC, HMI Design, Servo & Stepper Motor Control
+- **Drives & Control:** VFD, DOL / Star-Delta / Forward-Reverse Starters, RLC & MCC Panel Design, Switchgear & Substation
+- **Industrial Communication:** PROFINET, Modbus, RS-485
+- **Design & Tools:** AutoCAD Electrical, Factory I/O, Solar PV Off-Grid Design, Git/GitHub, MS Excel
 
 ---
 
-### 💼 Technical Experience
+### 💼 Experience
 
-*   **Automation Pro Trainee** @ Ulterior Engineering Ltd, Gazipur *(Completed)*
-    *   *Core focus:* PLC, VFD, HMI, MCC/RLC, Servo/Stepper control, PROFINET & Modbus diagnostics.
-*   **Electrical Engineering Intern** @ Dynamic Engineering Solutions *(Sep – Nov 2025)*
-    *   *Core focus:* Electrical installation, testing, basic commissioning, and troubleshooting.
+- **Automation Pro Trainee** — Ulterior Engineering Ltd *(Jun – Jul 2026)*
+  - 200-hour Professional Industrial Automation Design Training: PLC, VFD, HMI, MCC/RLC, Servo/Stepper control, PROFINET & Modbus.
+- **Industrial Attachment (Internship)** — Dynamic Engineering Solutions *(Sep – Nov 2025)*
+  - Electrical installation, testing, commissioning, and troubleshooting.
+- **Sales Lead** — Manarah Publication *(Sep – Dec 2024)*
 
 ---
 
 ### 🚀 Featured Projects
 
-*   **Industrial Oil Mill Automation (FMCG)** - Siemens S7-1200, VFD, HMI.
-*   **Particle Mill Process Automation** - PLC Logic, Digital/Analog I/O, VFD Monitoring.
-*   **Automatic Conveyor Belt Control System** - Sequential Logic, Sensor Integration.
-*   **Star-Delta Forward & Reverse Motor Control Panel** - Interlocking, Protection Logic.
+- **Industrial Oil Mill Automation (FMCG)** — Siemens S7-1200, TIA Portal, VFD, HMI
+- **Textile Washing Machine Automation** — PLC logic, VFD, HMI
+- **Pick and Place Robot** — PLC control, servo/stepper positioning
 
-> 📂 **[See Full Project Showcase in Drive](https://drive.google.com/drive/folders/1Gloqj2vxfW4hxvNW8BdcOJH05UT3ApUb?usp=sharing)**
 ---
 
 ### 🎓 Education
 
-*   **Diploma in Electrical Technology** | Mymensingh Polytechnic Institute (Dec 2025)
-*   **SSC Vocational in General Electronics** | Mymensingh Technical Training Center (2021)
+- **Diploma in Electrical Technology** — Mymensingh Polytechnic Institute (2022 – 2025), CGPA 3.08/4.00
+- **SSC Vocational in General Electronics** — Mymensingh Technical Training Center (2021), GPA 5.00/5.00
+
+---
+
+### 📜 Certifications
+
+- **Professional Industrial Automation Design Training** — Ulterior Engineering Ltd (Jun 2026)
+- **EF SET English Certificate** — 59/100 (B2)
 
 ---
 
 ### 🌐 Connect With Me
 
-📫 **Email:** wkazisan@gmail.com  
-📞 **Phone:** +880 1823805134  
-🌐 **Portfolio:** [wkazisan.pro.bd](https://wkazisan.pro.bd)  
-💼 **LinkedIn:** [in/wkazisan](https://linkedin.com/in/wkazisan)  
+📫 **Email:** wkazisan@gmail.com
+📞 **Phone:** +880 1823805134
+🌐 **Portfolio:** [wkazisan.pro.bd](https://wkazisan.pro.bd)
+💼 **LinkedIn:** [in/wkazisan](https://linkedin.com/in/wkazisan)
 
 ---
-
-### 📄 Detailed Resume
-
-Want to know more about my work experience and projects? 
-
-👉 **[See Full CV / Resume Here](https://drive.google.com/file/d/1EK7JFdIci5HuGB_eWqyb4YLxPKFGwfMm/view?usp=sharing)**
-
 
 <p align="center">
   <img src="https://yourinsights.vercel.app/api/insight?username=wkazisan&theme=github_dark&graph=true&languages=false&streak=true&stats=true&header=false&summary=false&profile=false" alt="GitHub Insights" />
