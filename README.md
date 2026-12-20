@@ -4,9 +4,11 @@
 
 📍 Mymensingh, Bangladesh
 
+🌐 [Diploma electrical engineer portfolio](https://wkazisan.pro.bd) · ⚡ [WattWise electrical calculator](https://wattwise.asf.sale) · ✍️ [My Bangla electrical blog](https://wkazisan.ami.bd) · 💼 [LinkedIn](https://linkedin.com/in/wkazisan)
+
 🔍 Open to entry-level Maintenance / Automation Engineer roles in Textiles, Pharmaceuticals, Steel, or Power Generation.
 
-Diploma Electrical Engineer working with Siemens S7-1200 PLC (TIA Portal), VFD, HMI, and RLC & MCC control panels. My goal is to optimize industrial processes, reduce downtime, and keep factory operations running efficiently.
+Diploma Electrical Engineer (Diploma in Electrical Technology, Mymensingh Polytechnic Institute) working with Siemens S7-1200 PLC (TIA Portal), VFD, HMI, and RLC & MCC control panels. Currently studying BSc in EEE (For Diploma Holder) at Uttara University, Dhaka. My goal is to optimize industrial processes, reduce downtime, and keep factory operations running efficiently.
 
 ---
 
@@ -31,14 +33,18 @@ Diploma Electrical Engineer working with Siemens S7-1200 PLC (TIA Portal), VFD, 
 
 ### 🚀 Featured Projects
 
+- **[WattWise](https://wattwise.asf.sale)** — Free open-source electrical calculator for Bangladesh: 22 calculators (load, cable sizing, voltage drop, MCB/MCCB, earthing, electricity bill, solar PV and more), Android app, MIT licensed. Source: [wkazisan/wattwise](https://github.com/wkazisan/wattwise)
 - **Industrial Oil Mill Automation (FMCG)** — Siemens S7-1200, TIA Portal, VFD, HMI
 - **Textile Washing Machine Automation** — PLC logic, VFD, HMI
 - **Pick and Place Robot** — PLC control, servo/stepper positioning
+
+More projects with full explanations: [Waiz Kuruni Ahmed Zisan — portfolio](https://wkazisan.pro.bd)
 
 ---
 
 ### 🎓 Education
 
+- **BSc in EEE (For Diploma Holder)** — Uttara University, Dhaka *(ongoing)*
 - **Diploma in Electrical Technology** — Mymensingh Polytechnic Institute (2022 – 2025), CGPA 3.08/4.00
 - **SSC Vocational in General Electronics** — Mymensingh Technical Training Center (2021), GPA 5.00/5.00
 
@@ -54,8 +60,9 @@ Diploma Electrical Engineer working with Siemens S7-1200 PLC (TIA Portal), VFD, 
 ### 🌐 Connect With Me
 
 📫 **Email:** wkazisan@gmail.com
-📞 **Phone:** +880 1823805134
 🌐 **Portfolio:** [wkazisan.pro.bd](https://wkazisan.pro.bd)
+⚡ **WattWise:** [wattwise.asf.sale](https://wattwise.asf.sale)
+✍️ **Blog:** [wkazisan.ami.bd](https://wkazisan.ami.bd)
 💼 **LinkedIn:** [in/wkazisan](https://linkedin.com/in/wkazisan)
 
 ---
