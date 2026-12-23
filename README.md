@@ -94,22 +94,6 @@
 
 ---
 
-## 🎓 Education & Certifications
-
-| Qualification | Institution | Detail |
-| --- | --- | --- |
-| **BSc in EEE (For Diploma Holder)** | Uttara University, Dhaka | ongoing |
-| **Diploma in Electrical Technology** | Mymensingh Polytechnic Institute | 2022 – 2025 · CGPA 3.08/4.00 |
-| **SSC Vocational in General Electronics** | Mymensingh Technical Training Center | 2021 · GPA 5.00/5.00 |
-
-<p>
-  <img src="https://img.shields.io/badge/Certificate-Professional_Industrial_Automation_Design_Training-0E7C7B?style=flat-square" alt="Professional Industrial Automation Design Training certificate" />
-  <img src="https://img.shields.io/badge/Ulterior_Engineering_Ltd-Jun_2026-0B3C49?style=flat-square" alt="Ulterior Engineering Ltd, June 2026" />
-  <img src="https://img.shields.io/badge/EF_SET_English-59%2F100_(B2)-F2B705?style=flat-square" alt="EF SET English 59 of 100, B2" />
-</p>
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
